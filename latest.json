@@ -1,7 +1,7 @@
 {
-  "version": "4.4",
-  "manifest_path": "releases/4.4/knowledge/manifest.json",
-  "manifest_sha256": "e4958ef400c89efe5739d582f9a0316cd2fd26b0cc22ddaa9d377fcc229c6500",
-  "updated_at": "2026-11-28T00:00:00+08:00",
+  "version": "4.5",
+  "manifest_path": "releases/4.5/knowledge/manifest.json",
+  "manifest_sha256": "7b6e44b35e082fb45b79b3d892e4a719189f9c5fd3fcbb66e05281695600e54d",
+  "updated_at": "2026-12-01T00:00:00+08:00",
   "scope": "knowledge_data_only"
 }
