@@ -1,0 +1,27 @@
+{
+  "name": "MEME Knowledge Base public data",
+  "version": "4.7",
+  "updated_at": "2026-12-03T00:00:00+08:00",
+  "delivery_scope": "data_only_no_program_updates",
+  "sha256": {
+    "CHANGELOG.md": "077af136208d19d5962c8ce7694fbfbc10d9913d31769036e1c4f2828c183332",
+    "GUIDE.md": "907dd4bbdfbb33b04f44f123e8127e4e67c3d227c3436ed8203c07deb6bcdab7",
+    "README.md": "6be775db03ef0cedc0d5c89db758665ab08dfca18cbbf35429cce94c341badba",
+    "UPDATE_PROTOCOL.md": "2b95df842ecbbd3e468895d36fb301fd3b0312053a73746c682f4d4d22e9818b",
+    "core/knowledge_cards.jsonl": "ec69aa685ba4043f60c0268f9817e80d01f3cdc2eac41bb7a402b667e5aa11f3",
+    "eval/cases.jsonl": "5c320e36fd96f6a066a47729649bff84b2ad7ead12b80be0a895c1a43d1d19a4",
+    "evidence/discovery_queue.json": "32c14581397e9f5bd88409be758e14ca8f53c9e54d9c09d33a68f8d5d067dea8",
+    "evidence/source_registry.json": "2a524b8a1b24bff2267848caf69c7adf7debf9816ab10ae6e24bcdca0326225f",
+    "history/card_versions.jsonl": "c69f7352ff579f25edf46bc588038f77bad57d423f0224184dbb6cbe1eb00d32",
+    "hypotheses/experiment_specs.jsonl": "58029f1fc6f622d1b76387c3b0af2f141412a8c9f8af33a563d2dee51f15ac60",
+    "integration/AGENT_PLAN.md": "1b1fc466136d7c3c89821d1ade93ae651b9c47ea9fd68b95e3258eef827e34f3",
+    "integration/BACKTEST_REUSE_REVIEW.md": "7304faac64468d64d501e65a38e5544d257b47ad75e061fca13cb7934703ad2a",
+    "integration/CAPABILITY_BACKLOG.md": "edb97748d44ca064eb49050822ea743bcc1efcd982935ed8a3893705f039f5f8",
+    "integration/WASH_RESEARCH_REUSE.md": "bc4036d56b00d8241bc6496976b3509090a778bc4fba9eeb790d7a94586df58a",
+    "integration/event_contract.json": "9733a7903f412138db5c409477cec211e1a8a356478c55615644157f53a342a5",
+    "integration/feature_contract.json": "98d76d54f2000026c98dc954e87c0f33138cd4b21bc1e282a8afcd4ccc73a879",
+    "prompts/research_agent_zh.txt": "5a3c169f2f88553c5d3e077cbeb17e45f687364b4a3c34462a3c4c4add3c305f",
+    "quarantine/unsupported_claims.jsonl": "211275dc08170ca0027662a9280265b13ae76b223b6feaf4b0dcb8fc8ee033da",
+    "schemas/knowledge_card.schema.json": "fa9f7721505f5e01d2698b78d4de7d8a5189c57a1c08056f9bb53bea7678ea9a"
+  }
+}
