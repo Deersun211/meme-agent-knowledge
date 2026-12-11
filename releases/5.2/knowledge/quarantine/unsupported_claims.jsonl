@@ -1,0 +1,82 @@
+{"id":"M01","claim":"LP烧掉就不会rug","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K014","K001"],"reviewed_at":"2026-10-13"}
+{"id":"M02","claim":"聪明钱多必然上涨","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K016","K027"],"reviewed_at":"2026-10-13"}
+{"id":"M03","claim":"成交笔数增加就是净资金流入","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K010","K017"],"reviewed_at":"2026-10-13"}
+{"id":"M04","claim":"固定某个止盈止损百分比适合所有新币","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K022"],"reviewed_at":"2026-10-13"}
+{"id":"M05","claim":"毕业概率高就是净盈利概率高","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K012"],"reviewed_at":"2026-10-13"}
+{"id":"M06","claim":"晒100倍截图证明方法稳定","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K018","K020","K027"],"reviewed_at":"2026-10-13"}
+{"id":"M07","claim":"回测最优参数就是成熟策略","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K013","K030"],"reviewed_at":"2026-10-13"}
+{"id":"M08","claim":"模拟触价可以按该价无限成交","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K006","K023"],"reviewed_at":"2026-10-13"}
+{"id":"M09","claim":"API报价成功说明随时能卖","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K007","K024"],"reviewed_at":"2026-10-13"}
+{"id":"M10","claim":"样本数等于快照行数","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K021"],"reviewed_at":"2026-10-13"}
+{"id":"M11","claim":"模型联网学习后即可跳过验证","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K028","K030"],"reviewed_at":"2026-10-13"}
+{"id":"M12","claim":"当前高价是已经实现的盈利","verdict":"不得作为成立规则；可能存在特定例子，不支持普适断言","knowledge_ids":["K032"],"reviewed_at":"2026-10-13"}
+{"id":"M13","claim":"Solana税率空字符串说明交易成本为零","verdict":"无此证据，不能作为已成立规则","knowledge_ids":["K003","K041","K042"],"reviewed_at":"2026-10-14"}
+{"id":"M14","claim":"Dune公开文档意味着免费免密实时全量样本，逐跳表每行都是独立买入。","reason":"公开说明不等于API授权或免费可用；路由粒度、覆盖与数据时效均有边界。","knowledge_ids":["K044","K045","K046"],"status":"unsupported"}
+{"id":"M15","claim":"成熟开源回测引擎盈利且前视检测通过，就可直接作为Solana新币可执行盈利证据。","reason":"撮合与路径假设未核实、数据覆盖与容量不同、诊断有漏检/误报边界。","knowledge_ids":["K023","K047","K048"],"status":"unsupported"}
+{"id":"M16","claim":"高TVL或小额模拟盈利足以证明更大仓位仍可按相同收益率退出。","reason":"交易金额、池型、活跃深度、费用与未来退出状态有区别；不能线性外推。","knowledge_ids":["K006","K049","K050"],"status":"unsupported"}
+{"id":"M17","claim":"代币账户Top20等于独立大户Top20；排除全部PDA后即可证明无集中操纵。","reason":"账户与控制权限粒度不同、结果截断、协议归因需证据，不能由地址类型判定最终受益人或操纵。","knowledge_ids":["K051","K052"],"status":"unsupported"}
+{"id":"M18","claim":"成交量高就是新增买盘；快速往返或共享AMM池即可证明刷量；历史LOB检测代码可直接验证Solana策略。","reason":"成交口径、对手结构、时序与域外适配不同，疑似行为不证明意图或盈利。","knowledge_ids":["K053","K054"],"status":"unsupported"}
+{"id":"M19","claim":"日志提及swap就是成功买入；RPC空值就是失败；最终成功可回填最初信号。","reason":"局部调用、整体执行、数据可用性与确认时序是不同证据，不能互相替代。","knowledge_ids":["K055","K056"],"status":"unsupported"}
+{"id":"M20","claim":"提高优先费或支付Jito最低小费就必定成交；返回签名或bundle_id即可记为买入；实际CU较低会自动只按实际CU支付。","reason":"费用、提交回执、调度和链上兑换是不同证据；legacy/v0优先费按请求预算计算，最低小费与接收回执均不保证落链。","knowledge_ids":["K055","K057","K058"],"status":"unsupported"}
+{"id":"M21","claim":"单一地址RPC翻到空页就是全市场无更早交易；节点最早可用slot足以证明历史完整；blockTime就是信号首次可见时间。","reason":"地址索引口径、分页状态、节点保留、方法支持和实时可见时间是不同问题，需覆盖账本与探针验证。","knowledge_ids":["K019","K059","K060"],"status":"unsupported"}
+{"id":"M22","claim":"报价outAmount就是可实现成交；priceImpactPct和slippageBps都应再次当手续费扣除；提高滑点容忍等于获得更好成交。","reason":"报价、阈值、冲击、费用和实际输出是不同字段/阶段；更宽阈值只是容许更差结果，不保证落链或改善价格。","knowledge_ids":["K007","K008","K061"],"status":"unsupported"}
+{"id":"M23","claim":"每次买入都永久损失一笔固定ATA租金；卖出后账户自动关闭并必定退回最初付款人。","reason":"首次/复用状态、创建交易费、可回收余额、关闭资格、退款目标和实际链上结果必须分开；最低余额不可硬编码。","knowledge_ids":["K062","K063"],"status":"unsupported"}
+{"id":"M24","claim":"RPC返回signature或receivedSignature就等于成交；超时/null时重新签名发送不会导致重复买入。","reason":"接收、处理、确认和过期是不同状态；null原因不唯一，新signature若不绑定原intent并核对原状态，可能形成重复仓位。","knowledge_ids":["K064","K065"],"status":"unsupported"}
+{"id":"M25","claim":"只要模拟或预检err=null，交易就一定会落链且按模拟输出成交；替换blockhash的模拟也能证明原交易有效。","reason":"模拟不广播且可能未验签/替换blockhash；真实处理还有状态、年龄、费用账户、加载、执行和提交阶段，必须用同消息链上结果核验。","knowledge_ids":["K066","K067"],"status":"unsupported"}
+{"id":"M26","claim":"只要Token-2022转账税为零且买入成功，就不存在代币层面的冻结、暂停、全局代理或hook退出风险。","reason":"Token-2022存在多类独立控制扩展；买入和卖出的账户、hook状态及额外依赖也可能不同并动态变化。","knowledge_ids":["K003","K068","K069"],"status":"unsupported"}
+{"id":"M27","claim":"代币名称、符号、图片或当前creator字段相同就能唯一确定同一项目，并可安全回填全部历史样本。","reason":"展示元数据可能重复或由authority/delegate修改，Token-2022元数据指针也可更新；历史归因必须使用mint与当时可见快照，creator还需区分verified。","knowledge_ids":["K070","K071"],"status":"unsupported"}
+{"id":"M28","claim":"只要LP已烧或显示锁仓，整个代币就不会rug，且任何金额都能安全卖出。","reason":"锁定只约束可验证的对应流动性份额；未锁LP、其他池、CLMM区间、持币抛售、代币权限、费用和执行失败仍可造成损失或无法退出。","knowledge_ids":["K006","K014","K023","K072"],"status":"unsupported"}
+{"id":"M29","claim":"代币当前供应量低或曾大量销毁，就能证明未来不会增发稀释并可直接买入。","reason":"当前supply和Burn只描述相应时点；未来基础增发取决于mint authority，历史回测还需防止事后撤权状态回填。其他扩展、流动性和价格风险仍独立存在。","knowledge_ids":["K001","K073"],"status":"unsupported"}
+{"id":"M30","claim":"Pump币只要显示100%毕业，就代表PumpSwap池已经上线，虚拟储备也是可立即退出的真实流动性。","reason":"complete、迁移和pool_active是不同状态；合成迁移还存在指令版本和迁移间隙。虚拟储备用于定价，不能替代真实储备、账户余额和可执行报价。","knowledge_ids":["K074","K075"],"status":"unsupported"}
+{"id":"M31","claim":"所有Pump新币都直接以SOL报价；目标币池的raw vault余额就是最终可退出SOL深度。","reason":"新币可用Pump币作为quote mint并需要多跳折回终端资产；raw vault还可能含待领取费用，报价应使用每跳effective reserves和完整路径。","knowledge_ids":["K076","K077"],"status":"unsupported"}
+{"id":"M32","claim":"Holder Rewards就是稳定年化收益；只要买入持有就一定持续到账。","reason":"奖励仅来自实际交易费，资格、快照、排除地址、金库与人数门槛均影响分配；无交易/费用不足可为零，quote资产也会波动。","knowledge_ids":["K078","K079"],"status":"unsupported"}
+{"id":"M33","claim":"只要给交易加DontFront并支付最低Jito tip，就能保证不被夹、优先落链并获得更好价格。","reason":"DontFront只约束Jito Block Engine内的特定bundle排序且官方明确不保证覆盖所有排序；最低tip不保证赢得竞拍，落链还受优先费、CU、blockhash、拥堵和失败影响，净效果必须实验。","knowledge_ids":["K080","K081"],"status":"unsupported"}
+{"id":"M34","claim":"Pump币的创建者地址永远代表项目方；任何领取创作者费的交易发起人都是开发者并获得了该笔收入。","reason":"creator可因共享配置或CTO改变，permissionless领取/分配可由第三方调用；应区分原始创建者、当前字段、admin、caller、shareholder和实际收款人。","knowledge_ids":["K082","K083"],"status":"unsupported"}
+{"id":"M35","claim":"Mayhem成交量都是自然买盘，或者反过来全部都是机器人量；只要跟随其放量就能获利。","reason":"Mayhem允许Agent与真实用户同时交易，Agent也不保证参与每个启用币；机制和模式可能变化。必须逐笔分层、保留unknown并用未来对照检验，不能由放量直接推出盈利。","knowledge_ids":["K084","K085"],"status":"unsupported"}
+{"id":"M36","claim":"标有Tokenized Agent的币就是AI项目，会把所有收入自动回购销毁，所以可以稳定上涨。","reason":"官方披露明确该设置本身不使用AI；回购依赖实际存入、可变比例和执行成功，未用于回购的资产可能由创建者领取，供应减少也不保证价格上涨。","knowledge_ids":["K086","K087"],"status":"unsupported"}
+{"id":"M37","claim":"FOMC是一个2:00瞬间完整公开的事件；只要会议当天暂停MEME交易就必然减少亏损。","reason":"声明、实施说明、新闻发布会、问答和纪要分阶段公开，程序实际接收还有延迟；固定暂停也会产生机会成本，必须在未来独立样本中比较尾部与净结果。","knowledge_ids":["K088","K089"],"status":"unsupported"}
+{"id":"M38","claim":"Pump币的创建付款人就是开发者；创建交易中的初始买入证明已有独立外部市场需求。","reason":"官方机制允许creator、user/payer和首位买家分离，也允许创建与初始买入组成同一流程。资金可以真实存在，但地址身份和独立需求必须另行归因。","knowledge_ids":["K090","K091"],"status":"unsupported"}
+{"id":"M39","claim":"Solana优先费按实际使用CU结算；模拟成功且近期费用为0就能免费保证MEME交易落块。","reason":"legacy/v0按请求CU上限计费且失败仍可能收费；模拟与实发状态会变化，无账户近期费常反映最低样本，不能保证目标可写账户集合的落块。","knowledge_ids":["K092","K093"],"status":"unsupported"}
+{"id":"M40","claim":"RPC超时说明交易未发送；无论旧blockhash是否有效，都可以立即换blockhash重签且不会重复成交。","reason":"RPC超时和状态null都可能是不确定状态。同signature重广播与新signature重建不同；旧blockhash有效时两笔交易都可能被网络接受，过期后也需核对历史和状态。","knowledge_ids":["K065","K094"],"status":"unsupported"}
+{"id":"M41","claim":"WebSocket连接没有报错且候选为零，说明市场确实没有任何可交易标的。","reason":"连接状态不证明订阅过滤范围、连续送达、节点方法能力或交易版本解码完整；必须用slot水位、能力探针和补查覆盖区分真实零事件与静默漏采。","knowledge_ids":["K095","K096"],"status":"unsupported"}
+{"id":"M42","claim":"断线后把历史交易补回来，就可以按链上blockTime当作当时实时看到并回测入场。","reason":"补回事件直到backfill_observed_at才对策略可见；按较早blockTime触发会产生未来数据泄漏和虚假低延迟。","knowledge_ids":["K096"],"status":"unsupported"}
+{"id":"M43","claim":"getBlock报不支持交易版本时可以跳过该交易或把该块当空块，整体覆盖仍完整。","reason":"不支持版本会使读取失败且块接口不提供降级部分结果；跳过会形成系统性盲区，必须保留错误、升级版本支持并量化未解缺口。","knowledge_ids":["K095"],"status":"unsupported"}
+{"id":"M44","claim":"有流动性池和聚合器报价就证明Token-2022代币可自由转让和卖出。","reason":"NonTransferable会在协议层拒绝Transfer/TransferChecked；报价和池状态不能替代mint扩展解析或实际路径验证。","knowledge_ids":["K097"],"status":"unsupported"}
+{"id":"M45","claim":"某个账户启用MemoTransfer，说明该mint所有转账都必须带memo，或者该币不能卖。","reason":"MemoTransfer是目标账户级入账要求，不自动约束mint全局或该账户的转出；具体路由需按目标账户和指令顺序判断。","knowledge_ids":["K098"],"status":"unsupported"}
+{"id":"M46","claim":"direct transfer成功或任一CPI失败，都足以给整个mint判定永久可卖或永久不可卖。","reason":"CpiGuard结果取决于具体账户、direct/CPI调用方式和authority；账户级结果不可无证据外推整个mint，且未来状态和路由仍可能变化。","knowledge_ids":["K098"],"status":"unsupported"}
+{"id":"M47","claim":"Token-2022的UI余额增加就等于链上增发、转入或奖励实际到账。","reason":"ScaledUiAmount和InterestBearingConfig都能在raw amount及supply不变时改变UI显示量，必须以raw账本和具体MintTo/Transfer证据区分。","knowledge_ids":["K099"],"status":"unsupported"}
+{"id":"M48","claim":"InterestBearingConfig标注的年化利率可以直接作为持有收益率加入回测。","reason":"配置利率仅参与UI amount计算，不证明发行人支付、资产价值、可赎回性或市场价格；不能直接计入现金流或PnL。","knowledge_ids":["K099"],"status":"unsupported"}
+{"id":"M49","claim":"当前倍率和当前利率足够准确重建该Token-2022资产的全部历史余额、市值与收益。","reason":"倍率可计划或立即更新，利率也有更新时间线；当前配置回填历史会造成泄漏，且数量和价格basis不一致会产生系统性失真。","knowledge_ids":["K100"],"status":"unsupported"}
+{"id":"M50","claim":"Confidential Balances只是隐藏备注，链上索引器仍能直接读取全部余额和转账金额。","reason":"官方机制加密机密余额与转账金额；普通观察者可见地址关系但不能从密文读取金额。","knowledge_ids":["K101"],"status":"unsupported"}
+{"id":"M51","claim":"公共余额为0的机密账户可按零持仓计入集中度和流入统计。","reason":"账户可能仍有加密pending/available余额；未知不能填零，否则分母、排名与净流入均会失真。","knowledge_ids":["K101","K102"],"status":"unsupported"}
+{"id":"M52","claim":"设置了auditor pubkey就意味着任何人都能解密，或auditor可以移动持有人资产。","reason":"只有相应secret key持有人能解密其覆盖的转账金额，且审计读取权不授予转账权限或完整账户余额可见性。","knowledge_ids":["K101"],"status":"unsupported"}
+{"id":"M53","claim":"只要存在MintCloseAuthority，该Token-2022币就已经关闭或一定不可交易。","reason":"该扩展只授予供应归零后的关闭能力；是否关闭需核验supply、mint账户和成功CloseAccount证据。","knowledge_ids":["K103"],"status":"unsupported"}
+{"id":"M54","claim":"mint supply为0就等于mint账户已关闭。","reason":"零供应是关闭前提但不是关闭动作本身；未执行成功CloseAccount时mint仍可能存在。","knowledge_ids":["K103"],"status":"unsupported"}
+{"id":"M55","claim":"只要旧token account、元数据或流动性池仍存在，就能证明对应mint仍有效。","reason":"官方说明关闭mint后仍可残留空token accounts；所有旧引用都需与当时mint账户存在性独立核验。","knowledge_ids":["K103","K104"],"status":"unsupported"}
+{"id":"M56","claim":"有Pausable扩展就代表代币当前已经暂停或永久不可交易。","reason":"PausableConfig同时存储能力与当前paused状态，Resume可恢复；必须按时点区分。","knowledge_ids":["K105"],"status":"unsupported"}
+{"id":"M57","claim":"入场时未暂停就能保证之后正常卖出。","reason":"pause authority可在持仓期间切换状态，一次检查不能覆盖未来退出可达性。","knowledge_ids":["K106"],"status":"unsupported"}
+{"id":"M58","claim":"暂停只影响卖出，持有人仍可转账或销毁，发行方仍可增发。","reason":"官方机制说明paused时transfer、mint和burn均被Token-2022程序拒绝。","knowledge_ids":["K105"],"status":"unsupported"}
+{"id":"M59","claim":"Permissioned Burn让发行方可以单方面销毁任意持有人余额。","reason":"authority只是共同签名者；仍需token account owner或delegate签名，不能单独销毁。","knowledge_ids":["K107"],"status":"unsupported"}
+{"id":"M60","claim":"存在Permissioned Burn就表示代币无法转账或卖出。","reason":"该扩展直接改变burn指令与签名条件，普通transfer/swap必须按实际路径及其他扩展另行验证。","knowledge_ids":["K107","K108"],"status":"unsupported"}
+{"id":"M61","claim":"只要曾启用Permissioned Burn，今后标准burn永远不可用。","reason":"authority可通过SetAuthority设为None；官方机制说明这会重新启用标准burn，虽然扩展数据仍保留。","knowledge_ids":["K107"],"status":"unsupported"}
+{"id":"M62","claim":"ConfidentialMintBurn资产的公开supply为0就表示没有流通供应。","reason":"总供应由扩展以密文维护；公开字段不能替代机密供应。","knowledge_ids":["K109","K110"],"status":"unsupported"}
+{"id":"M63","claim":"公开看到机密mint或burn指令就能计算增发、销毁数量与销毁率。","reason":"指令类型可见但金额加密，burn还需pending与Apply阶段；无解密证据不能给出数值。","knowledge_ids":["K109","K110"],"status":"unsupported"}
+{"id":"M64","claim":"供应ElGamal公钥或auditor公钥公开，所以任何人都能解密供应。","reason":"公钥用于加密/验证，不赋予秘密密钥；公开观察者不能由公钥或密文恢复数值。","knowledge_ids":["K109","K110"],"status":"unsupported"}
+{"id":"M65","claim":"Token-2022账户创建后扩展集合永远固定。","reason":"Reallocate允许owner给已初始化token account增加空间，部分账户级扩展可随后配置。","knowledge_ids":["K111","K112"],"status":"unsupported"}
+{"id":"M66","claim":"执行Reallocate就表示目标扩展已经启用。","reason":"Reallocate只调整空间；目标扩展仍需独立初始化、配置或启用并核验状态。","knowledge_ids":["K111","K112"],"status":"unsupported"}
+{"id":"M67","claim":"扩容付款人可以不经token account owner同意修改账户扩展。","reason":"payer负责补足资金，但Reallocate仍需owner或其多签授权；角色不可混同。","knowledge_ids":["K111"],"status":"unsupported"}
+{"id":"M68","claim":"持有人可以像普通account delegate一样撤销PermanentDelegate。","reason":"PermanentDelegate位于mint并作用于全部token accounts，账户owner不能撤销；轮换或清除由当前delegate通过SetAuthority完成。","knowledge_ids":["K005"],"status":"unsupported"}
+{"id":"M69","claim":"开启CPI Guard即可保护余额不被PermanentDelegate转移或销毁。","reason":"官方扩展指南说明permanent delegate可绕过CPI Guard执行transfer或burn。","knowledge_ids":["K005","K113"],"status":"unsupported"}
+{"id":"M70","claim":"PermanentDelegate存在就证明项目一定会没收持有人资产。","reason":"扩展提供能力但不证明未来行为；需核验权限控制、历史动作、余额类型并通过未运行的E53评估策略影响。","knowledge_ids":["K005","K113"],"status":"unsupported"}
+{"id":"M71","claim":"TransferFeeConfig只有一个当前费率字段，更新后立即生效。","reason":"配置保存older/newer两套fee并按epoch选择；官方文档说明SetTransferFee从两个epoch后生效。","knowledge_ids":["K003"],"status":"unsupported"}
+{"id":"M72","claim":"转账费在每次转账时直接进入固定的项目手续费钱包。","reason":"费用先扣留于destination token account，可直接提取或先permissionless harvest到mint后再提取。","knowledge_ids":["K003"],"status":"unsupported"}
+{"id":"M73","claim":"所有Token-2022转账费都可以用一次固定百分比准确加入回测。","reason":"epoch切换、maximum fee、多跳、raw舍入、报价含费与扣留生命周期都会改变净额和可用余额。","knowledge_ids":["K003","K114"],"status":"unsupported"}
+{"id":"M74","claim":"DefaultAccountState更新会批量改变所有既有token accounts的状态。","reason":"官方文档明确更新只影响future token accounts，既有账户保持当前状态。","knowledge_ids":["K115"],"status":"unsupported"}
+{"id":"M75","claim":"读取mint当前默认状态即可准确判断所有买入和卖出账户是否冻结。","reason":"不同账户有自己的创建时点和freeze/thaw历史，当前mint默认值不能替代实际route-account状态。","knowledge_ids":["K115","K116"],"status":"unsupported"}
+{"id":"M76","claim":"使用DefaultAccountState默认冻结就证明发行方一定会阻止卖出。","reason":"扩展提供账户准入能力但不证明未来行为；合规资产可有issuer或程序化ACL解冻，实际风险需验证路径、权限和时延。","knowledge_ids":["K068","K115","K116"],"status":"unsupported"}
+{"id":"M77","claim":"同一mint的Transfer Hook额外账户可以解析一次后永久缓存。","reason":"hook程序地址和ExtraAccountMetaList可独立更新，动态seed还可依赖本次指令、前序账户和账户数据；跨flow缓存会产生陈旧依赖。","knowledge_ids":["K117","K118"],"status":"unsupported"}
+{"id":"M78","claim":"Transfer Hook会自动继承发送者签名，可随意从钱包收取额外费用。","reason":"原转账账户在hook CPI中只读且sender signer权限不延伸；额外支付需预授权delegate等明确能力，但hook仍可拒绝转账。","knowledge_ids":["K117","K118"],"status":"unsupported"}
+{"id":"M79","claim":"带Transfer Hook的代币只要能收到或有DEX报价就证明一定能卖出。","reason":"收到、报价、构建和卖出执行是不同证据；动态程序/账户依赖和hook拒绝必须按拟执行消息重新验证。","knowledge_ids":["K117","K118"],"status":"unsupported"}
+{"id":"M80","claim":"Transfer Hook的Execute amount等于接收账户实际可用净到账量。","reason":"审阅实现传给Execute的是gross transfer amount，而destination可用余额增加gross-fee，fee另计入withheld。","knowledge_ids":["K119","K120"],"status":"unsupported"}
+{"id":"M81","claim":"Hook在Transfer Fee扣除和余额变化之前运行，因此只能看到旧余额。","reason":"官方指南与审阅实现显示Hook在其他转账逻辑之后调用，执行时账户反映末态。","knowledge_ids":["K119"],"status":"unsupported"}
+{"id":"M82","claim":"同账户自转账可以用来验证普通卖出会触发的Transfer Hook和费用。","reason":"自转账在余额操作和Hook调用前提前返回，不代表普通source→destination路径。","knowledge_ids":["K119","K120"],"status":"unsupported"}
