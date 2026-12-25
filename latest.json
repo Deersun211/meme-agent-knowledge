@@ -1,7 +1,7 @@
 {
-  "version": "6.5",
-  "manifest_path": "releases/6.5/knowledge/manifest.json",
-  "manifest_sha256": "92993eb0c3049ee31a26fc5424cc0a1fab125d464f335661d3b0b24996f00548",
-  "updated_at": "2026-12-24",
+  "version": "6.6",
+  "manifest_path": "releases/6.6/knowledge/manifest.json",
+  "manifest_sha256": "0cf5e2fe6b4eb3f3eaefbe01e8b2cef0809956c244236d430a6bac057adb67ad",
+  "updated_at": "2026-12-25",
   "scope": "knowledge_data_only"
 }
